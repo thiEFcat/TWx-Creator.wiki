@@ -11,4 +11,5 @@ TWx Creator를 이 곳에 올려 두었다는 것은 곧 여러분들이 TWx Cre
 이 부분에서는 TWx Creator에서 스크립트 분석에 사용되는 TWxScript와 출력 형식으로 사용되는 TWx 포맷에 대해 설명합니다.
 
 ## TWxScript
+TWxScript에 대한 설명은 [이 링크](https://github.com/thiEFcat/TWx-Creator/wiki/TWxScript-(%ED%95%9C%EA%B5%AD%EC%96%B4))를 참고하세요.
 ## TWx Beatmap format
