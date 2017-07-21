@@ -1,4 +1,4 @@
-# 도입
+# Intro
 TWx Creator is a scripting tool for making TWx beatmap file.
 
 Sorry for my English. There is a possibility that the meaning is not interpreted properly.
