@@ -10,7 +10,7 @@ This command defines a 'Block' (a.k.a 'Measure').
 Block does the same role as measure in sheet music.  
 Without any additional commands, Beat of the defined block is 4/4 in default.
 
-**Constraint** You can define only one block at a line.
+**Constraint** You can define only one block at a line.  
 **Usage** `#`  
 **Example** `#`
 
