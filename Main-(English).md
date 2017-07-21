@@ -13,6 +13,6 @@ Work in progress.
 This part explains about TWxScript, which is used in script parsing, and TWx format, which is exported as a result.
 
 ## TWxScript
-[This link](https://github.com/thiEFcat/TWx-Creator/wiki/TWxScript-(%ED%95%9C%EA%B5%AD%EC%96%B4)) contains instruction of TWxScript.
+[This link](https://github.com/thiEFcat/TWx-Creator/wiki/TWxScript-(English)) contains instruction of TWxScript.
 ## TWx Beatmap format
 Work in progress.
