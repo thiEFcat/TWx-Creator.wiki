@@ -13,3 +13,4 @@ TWx Creator를 이 곳에 올려 두었다는 것은 곧 여러분들이 TWx Cre
 ## TWxScript
 TWxScript에 대한 설명은 [이 링크](https://github.com/thiEFcat/TWx-Creator/wiki/TWxScript-(%ED%95%9C%EA%B5%AD%EC%96%B4))를 참고하세요.
 ## TWx Beatmap format
+TWx 포맷에 대한 설명은 [이 링크](https://github.com/thiEFcat/TWx-Creator/wiki/TWx-%ED%8F%AC%EB%A7%B7-(%ED%95%9C%EA%B5%AD%EC%96%B4))를 참고하세요.
