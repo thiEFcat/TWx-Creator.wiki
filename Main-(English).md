@@ -15,4 +15,4 @@ This part explains about TWxScript, which is used in script parsing, and TWx for
 ## TWxScript
 [This link](https://github.com/thiEFcat/TWx-Creator/wiki/TWxScript-(English)) contains instruction of TWxScript.
 ## TWx Beatmap format
-Work in progress.
+[This link](https://github.com/thiEFcat/TWx-Creator/wiki/TWx-Beatmap-format-(English)) contains instruction of TWx Beatmap format.
