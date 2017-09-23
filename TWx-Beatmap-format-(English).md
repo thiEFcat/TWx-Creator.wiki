@@ -100,6 +100,6 @@ An array of IDs of notes which are connected with this note.
 
 **Restriction** Should be a valid value. Should be smaller than this note's ID. Cannot connect notes which are not hold/slide notes or flick notes. Indiscreet connecting will cause error.
 
-# Terms of use
+# Terms of Use
 TWx Beatmap format is open to everybody. Everyone can use TWx freely and include TWx to their own program.  
 **TWx is waiting to be used by you! :)**
